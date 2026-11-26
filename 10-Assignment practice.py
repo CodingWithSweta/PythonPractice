@@ -28,4 +28,4 @@ if registration_number == "1221" :
    else:
        print("Subject not available.")
 else:
-    print("Registration failed.") 
+    print("Registration failed.")
