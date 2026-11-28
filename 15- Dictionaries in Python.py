@@ -27,7 +27,18 @@ students = {"name":"Sweta","age":28,"city":"Hajipur"}
 #     print(k, students[k])
 
 # Nested dictionary
-employes = {
-    "E101":{"name":"Sweta","age":28,"city":"Hajipur"},
-    "E102":{"name":"Raj","age":30,"city":"Delhi"}
+# employes = {
+#     "E101":{"name":"Sweta","age":28,"city":"Hajipur"},
+#     "E102":{"name":"Raj","age":30,"city":"Delhi"}
+# }
+# print(employes["E101"]["name"])
+
+# employe = {"name":"Sweta", "age": 50, "state":"Bihar"}
+# print(employe["name"])
+
+# Mapping wrong -> correct
+mapper = {
+    "mombai" : "mumbai", 
+    "kolkatta" : "kolkata"
 }
+print(mapper["mombai"])
