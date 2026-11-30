@@ -1,0 +1,11 @@
+Order_ID,Order_Date,Customer_Name,City,Product,Quantity,Price,Payment_Type
+'ORD101','2026-11-15','RaHul ShaRMa','Patna','Laptop',1,45000,'UPI'
+'ORD102','2026-11-16','priya kuMari','Delhi','Mobile',2,15000,'Cash'
+'ORD103','2026-11-17','AMit KumAR','Mumbai','Headphones',3,1200,'Debit Card'
+'ORD104','2026-11-18','neha singh','Jaipur','Keyboard',2,800,'Credit Card'
+'ORD105','2026-11-19','ROHit verma','Lucknow','Mouse',4,500,'UPI'
+'ORD106','2026-11-20','ANJALI gupta','Kolkata','Monitor',1,12000,'Net Banking'
+'ORD107','2026-11-21','VIkas YaDAv','Patna','Smart Watch',2,2500,'Cash'
+'ORD108','2026-11-22','POOja ShARMA','Bengaluru','Tablet',1,18000,'UPI'
+'ORD109','2026-11-23','DeEPAK RAJ','Chennai','Printer',1,8500,'Debit Card'
+'ORD110','2026-11-24','Simran KaUR','Hyderabad','Speaker',3,2000,'Credit Card'
