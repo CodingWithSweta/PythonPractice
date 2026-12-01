@@ -99,7 +99,7 @@
 # total_salary_city = df.groupby("City")["Salary"].sum()
 # print(total_salary_city)
 
-# # Employee Count by Department
+# Employee Count by Department
 
 # df ["Department"] = df["Department"].str.strip().str.title()
 # count_dept = df.groupby("Department")["Employee_Id"].count()
