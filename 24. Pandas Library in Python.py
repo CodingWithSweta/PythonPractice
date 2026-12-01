@@ -1,13 +1,13 @@
 # Pandas library in Python
 
-import pandas as pd
+# import pandas as pd
 
-# 1. LOAD CSV FILE
+# # 1. LOAD CSV FILE
 
-df = pd.read_csv("Day24_Employee_Data.csv")
-print("\n--- Raw Data ---")
-print(df.head())
-print("\n--- Output ---")
+# df = pd.read_csv("Day24_Employee_Data.csv")
+# print("\n--- Raw Data ---")
+# print(df.head())
+# print("\n--- Output ---")
 
 # print("\n --- Bottom 5 Rows ---")
 # print(df.tail())
