@@ -1,5 +1,3 @@
-# # IF ELSE CONDITIONS
-
 # age=int(input("Enter Your age:"))
 
 # if age>=18:

@@ -1,4 +1,3 @@
-# # Learning Data Types in Python
 # 7 Data Types
 
 # # 1. Text Data Tpye1

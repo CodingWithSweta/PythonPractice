@@ -1,6 +1,4 @@
-# Input,Typecasting & Basic Calculation
-
-# name=input("Enter Your Name :")
+# name = input("Enter Your Name :")
 # print("Welcome",name)
 
 # age=int(input("Enter your age :"))

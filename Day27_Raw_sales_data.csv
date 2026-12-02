@@ -1,0 +1,21 @@
+Customer_ID,Order_Date,Customer_Name,City,State,Product_Category,Product_Name,Quantity,Unit_Price,Discount,Payment_Mode,Sales_Channel
+CUST001,2026-01-05,Aarav Sharma,Patna,Bihar,Electronics,Wireless Mouse,2,599,50,UPI,Online
+CUST002,2026-01-08,Priya Verma,Delhi,Delhi,Clothing,Cotton Kurti,1,1299,100,Credit Card,Retail Store
+CUST003,2026-01-12,Rohan Singh,Lucknow,Uttar Pradesh,Home & Kitchen,Mixer Grinder,1,2499,200,Cash,Online
+CUST004,2026-01-15,Sneha Gupta,Jaipur,Rajasthan,Beauty,Face Moisturizer,3,349,30,UPI,Marketplace
+CUST005,2026-01-19,Vikram Patel,Ahmedabad,Gujarat,Electronics,Bluetooth Speaker,1,1899,150,Debit Card,Online
+CUST006,2026-01-23,Ananya Das,Kolkata,West Bengal,Books,Python Programming,2,650,0,UPI,Retail Store
+CUST007,2026-02-02,Karan Mehta,Mumbai,Maharashtra,Clothing,Denim Jeans,1,1799,200,Credit Card,Marketplace
+CUST008,2026-02-06,Meera Nair,Kochi,Kerala,Home & Kitchen,Dinner Set,1,1599,100,Net Banking,Online
+CUST009,2026-02-10,Aditya Kumar,Ranchi,Jharkhand,Sports,Yoga Mat,2,799,80,UPI,Retail Store
+CUST010,2026-02-14,Isha Roy,Bhubaneswar,Odisha,Beauty,Hair Serum,2,499,50,Cash,Marketplace
+CUST011,2026-02-18,Rahul Yadav,Varanasi,Uttar Pradesh,Electronics,USB-C Charger,3,399,60,UPI,Online
+CUST012,2026-02-22,Kavita Joshi,Dehradun,Uttarakhand,Books,General Knowledge Guide,1,450,25,Debit Card,Retail Store
+CUST013,2026-03-01,Arjun Reddy,Hyderabad,Telangana,Clothing,Formal Shirt,2,999,100,Credit Card,Online
+CUST014,2026-03-05,Pooja Mishra,Prayagraj,Uttar Pradesh,Home & Kitchen,Electric Kettle,1,1199,100,UPI,Marketplace
+CUST015,2026-03-09,Sanjay Thakur,Shimla,Himachal Pradesh,Sports,Cricket Bat,1,2199,150,Cash,Retail Store
+CUST016,2026-03-13,Neha Kapoor,Chandigarh,Chandigarh,Beauty,Sunscreen Lotion,2,599,50,UPI,Online
+CUST017,2026-03-17,Manish Jain,Indore,Madhya Pradesh,Electronics,Wireless Earbuds,1,2499,250,Net Banking,Marketplace
+CUST018,2026-03-21,Tanya Bose,Guwahati,Assam,Clothing,Casual T-Shirt,3,499,75,Debit Card,Online
+CUST019,2026-03-25,Deepak Sahu,Raipur,Chhattisgarh,Home & Kitchen,Storage Containers,2,699,50,UPI,Retail Store
+CUST020,2026-03-29,Simran Kaur,Amritsar,Punjab,Books,Data Analytics Handbook,1,899,90,Credit Card,Marketplace

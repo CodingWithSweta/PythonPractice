@@ -1,4 +1,3 @@
- # # 1. Arithematic Operators
 # num1 = 40
 # num2 =8
 

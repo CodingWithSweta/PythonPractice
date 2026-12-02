@@ -1,4 +1,4 @@
-# string indexing
+# indexing
 
 # name = "sweta"
 # print(name)
