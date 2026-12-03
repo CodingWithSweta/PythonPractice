@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Customer_Name,City,State,Product_Category,Product_Name,Quantity,Unit_Price,Discount,Payment_Mode,Sales,Total_Sales,Order_Category
+ORD001,2026-01-05,Rahul Sharma,Patna,Bihar,electronics,wireless MOUSE,2,599,50,upi,online,1148,Low
+ORD002,2026-01-08,Priya Verma,Delhi,Delhi,ELECTRONICS,BLUETOOTH speaker,1,1899,100,Credit Card,RETAIL,1799,Low
+ORD003,2026-01-12,Amit Kumar,Lucknow,Uttar Pradesh,Electronics,SMARTPHONE,1,15999,500,cash,Online,15499,High
+ORD004,2026-01-15,Sneha Gupta,Jaipur,Rajasthan,electronics,smart WATCH,2,2499,200,UPI,marketplace,4798,Low
+ORD005,2026-01-19,Vikram Patel,Ahmedabad,Gujarat,ELECTRONICS,LED MONITOR,1,8999,400,debit card,ONLINE,8599,Medium
+ORD006,2026-01-23,Anjali Das,Kolkata,West Bengal,electronics,USB CABLE,5,199,20,upi,Retail,975,Low
+ORD007,2026-02-02,Karan Mehta,Mumbai,Maharashtra,Electronics,wireless KEYBOARD,2,1299,100,CREDIT CARD,online,2498,Low
+ORD008,2026-02-06,Meera Nair,Kochi,Kerala,ELECTRONICS,POWER BANK,1,1499,150,net banking,Marketplace,1349,Low
+ORD009,2026-02-10,Rohit Singh,Ranchi,Jharkhand,electronics,bluetooth EARPHONES,3,899,100,UPI,RETAIL,2597,Low
+ORD010,2026-02-14,Isha Roy,Bhubaneswar,Odisha,Electronics,SMART TV,1,24999,1000,cash,Online,23999,High
+ORD011,2026-02-18,Rahul Yadav,Varanasi,Uttar Pradesh,ELECTRONICS,USB HUB,2,799,50,upi,ONLINE,1548,Low
+ORD012,2026-02-22,Kavita Joshi,Dehradun,Uttarakhand,electronics,laptop BAG,1,999,100,Debit Card,retail,899,Low
+ORD013,2026-03-01,Arjun Reddy,Hyderabad,Telangana,Electronics,GAMING MOUSE,2,1599,150,CREDIT CARD,online,3048,Low
+ORD014,2026-03-05,Pooja Mishra,Prayagraj,Uttar Pradesh,electronics,external HARD DRIVE,1,4999,300,UPI,marketplace,4699,Low
+ORD015,2026-03-09,Sanjay Thakur,Shimla,Himachal Pradesh,ELECTRONICS,web CAMERA,2,2199,200,cash,RETAIL,4198,Low
+ORD016,2026-03-13,Neha Kapoor,Chandigarh,Chandigarh,electronics,wireless HEADPHONES,1,3499,250,upi,Online,3249,Low
+ORD017,2026-03-17,Manish Jain,Indore,Madhya Pradesh,Electronics,PORTABLE SPEAKER,3,1799,150,net banking,Marketplace,5247,Medium
+ORD018,2026-03-21,Tanya Bose,Guwahati,Assam,ELECTRONICS,tablet DEVICE,1,12999,500,DEBIT CARD,online,12499,High
+ORD019,2026-03-25,Deepak Sahu,Raipur,Chhattisgarh,electronics,FAST CHARGER,4,699,80,upi,Retail,2716,Low
+ORD020,2026-03-29,Simran Kaur,Amritsar,Punjab,Electronics,mechanical KEYBOARD,1,2999,200,Credit Card,MARKETPLACE,2799,Low

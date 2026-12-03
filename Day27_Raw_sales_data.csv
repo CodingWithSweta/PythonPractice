@@ -1,21 +1,21 @@
-Customer_ID,Order_Date,Customer_Name,City,State,Product_Category,Product_Name,Quantity,Unit_Price,Discount,Payment_Mode,Sales_Channel
-CUST001,2026-01-05,Aarav Sharma,Patna,Bihar,Electronics,Wireless Mouse,2,599,50,UPI,Online
-CUST002,2026-01-08,Priya Verma,Delhi,Delhi,Clothing,Cotton Kurti,1,1299,100,Credit Card,Retail Store
-CUST003,2026-01-12,Rohan Singh,Lucknow,Uttar Pradesh,Home & Kitchen,Mixer Grinder,1,2499,200,Cash,Online
-CUST004,2026-01-15,Sneha Gupta,Jaipur,Rajasthan,Beauty,Face Moisturizer,3,349,30,UPI,Marketplace
-CUST005,2026-01-19,Vikram Patel,Ahmedabad,Gujarat,Electronics,Bluetooth Speaker,1,1899,150,Debit Card,Online
-CUST006,2026-01-23,Ananya Das,Kolkata,West Bengal,Books,Python Programming,2,650,0,UPI,Retail Store
-CUST007,2026-02-02,Karan Mehta,Mumbai,Maharashtra,Clothing,Denim Jeans,1,1799,200,Credit Card,Marketplace
-CUST008,2026-02-06,Meera Nair,Kochi,Kerala,Home & Kitchen,Dinner Set,1,1599,100,Net Banking,Online
-CUST009,2026-02-10,Aditya Kumar,Ranchi,Jharkhand,Sports,Yoga Mat,2,799,80,UPI,Retail Store
-CUST010,2026-02-14,Isha Roy,Bhubaneswar,Odisha,Beauty,Hair Serum,2,499,50,Cash,Marketplace
-CUST011,2026-02-18,Rahul Yadav,Varanasi,Uttar Pradesh,Electronics,USB-C Charger,3,399,60,UPI,Online
-CUST012,2026-02-22,Kavita Joshi,Dehradun,Uttarakhand,Books,General Knowledge Guide,1,450,25,Debit Card,Retail Store
-CUST013,2026-03-01,Arjun Reddy,Hyderabad,Telangana,Clothing,Formal Shirt,2,999,100,Credit Card,Online
-CUST014,2026-03-05,Pooja Mishra,Prayagraj,Uttar Pradesh,Home & Kitchen,Electric Kettle,1,1199,100,UPI,Marketplace
-CUST015,2026-03-09,Sanjay Thakur,Shimla,Himachal Pradesh,Sports,Cricket Bat,1,2199,150,Cash,Retail Store
-CUST016,2026-03-13,Neha Kapoor,Chandigarh,Chandigarh,Beauty,Sunscreen Lotion,2,599,50,UPI,Online
-CUST017,2026-03-17,Manish Jain,Indore,Madhya Pradesh,Electronics,Wireless Earbuds,1,2499,250,Net Banking,Marketplace
-CUST018,2026-03-21,Tanya Bose,Guwahati,Assam,Clothing,Casual T-Shirt,3,499,75,Debit Card,Online
-CUST019,2026-03-25,Deepak Sahu,Raipur,Chhattisgarh,Home & Kitchen,Storage Containers,2,699,50,UPI,Retail Store
-CUST020,2026-03-29,Simran Kaur,Amritsar,Punjab,Books,Data Analytics Handbook,1,899,90,Credit Card,Marketplace
+Order_ID,Order_Date,Customer_Name,City,State,Product_Category,Product_Name,Quantity,Unit_Price,Discount,Payment_Mode,Sales
+ORD001,2026-01-05,rahul SHARMA,patna,BIHAR,electronics,wireless MOUSE,2,599,50,upi,online
+ORD002,2026-01-08,PRIYA verma,DELHI,delhi,ELECTRONICS,BLUETOOTH speaker,1,1899,100,Credit Card,RETAIL
+ORD003,2026-01-12,amit kumar,LUCKNOW,Uttar pradesh,Electronics,SMARTPHONE,1,15999,500,cash,Online
+ORD004,2026-01-15,SNEHA GUPTA,jaipur,RAJASTHAN,electronics,smart WATCH,2,2499,200,UPI,marketplace
+ORD005,2026-01-19,Vikram PATEL,AHMEDABAD,gujarat,ELECTRONICS,LED MONITOR,1,8999,400,debit card,ONLINE
+ORD006,2026-01-23,ANJALI das,kolkata,WEST BENGAL,electronics,USB CABLE,5,199,20,upi,Retail
+ORD007,2026-02-02,karan MEHTA,mumbai,MAHARASHTRA,Electronics,wireless KEYBOARD,2,1299,100,CREDIT CARD,online
+ORD008,2026-02-06,MEERA NAIR,KOCHI,kerala,ELECTRONICS,POWER BANK,1,1499,150,net banking,Marketplace
+ORD009,2026-02-10,rohit singh,ranchi,JHARKHAND,electronics,bluetooth EARPHONES,3,899,100,UPI,RETAIL
+ORD010,2026-02-14,ISHA roy,BHUBANESWAR,odisha,Electronics,SMART TV,1,24999,1000,cash,Online
+ORD011,2026-02-18,rahul YADAV,VARANASI,Uttar Pradesh,ELECTRONICS,USB HUB,2,799,50,upi,ONLINE
+ORD012,2026-02-22,KAVITA joshi,dehradun,UTTARAKHAND,electronics,laptop BAG,1,999,100,Debit Card,retail
+ORD013,2026-03-01,ARJUN reddy,hyderabad,TELANGANA,Electronics,GAMING MOUSE,2,1599,150,CREDIT CARD,online
+ORD014,2026-03-05,pooja MISHRA,PRAYAGRAJ,uttar pradesh,electronics,external HARD DRIVE,1,4999,300,UPI,marketplace
+ORD015,2026-03-09,SANJAY thakur,shimla,HIMACHAL PRADESH,ELECTRONICS,web CAMERA,2,2199,200,cash,RETAIL
+ORD016,2026-03-13,neha KAPOOR,CHANDIGARH,chandigarh,electronics,wireless HEADPHONES,1,3499,250,upi,Online
+ORD017,2026-03-17,MANISH jain,indore,MADHYA PRADESH,Electronics,PORTABLE SPEAKER,3,1799,150,net banking,Marketplace
+ORD018,2026-03-21,tanya BOSE,GUWAHATI,assam,ELECTRONICS,tablet DEVICE,1,12999,500,DEBIT CARD,online
+ORD019,2026-03-25,deepak SAHU,raipur,CHHATTISGARH,electronics,FAST CHARGER,4,699,80,upi,Retail
+ORD020,2026-03-29,SIMRAN kaur,AMRITSAR,punjab,Electronics,mechanical KEYBOARD,1,2999,200,Credit Card,MARKETPLACE
